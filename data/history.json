@@ -180,7 +180,7 @@
    "departure_at": "2027-01-27T07:00:00+01:00",
    "transfers": 1,
    "link": "/search/PAR2701DKR1?t=TO18010332001801146300001945ORYNCEDSS_9b5a549fbb4cd8896aeb29a09487ec12_13491&search_date=03122026&expected_price_uuid=01a23b31-cabb-8030-6275-a0f20e2df095&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=VR1F4wQZrs6Czl_yjhaDMA&expected_price_source=share&expected_price_currency=eur&expected_price=150",
-   "seenAt": "2026-12-05T23:02:10.456Z"
+   "seenAt": "2026-12-06T03:49:55.333Z"
   },
   "lastAlert": {
    "price": 160,
@@ -368,7 +368,7 @@
    "departure_at": "2027-01-01T11:00:00+01:00",
    "transfers": 1,
    "link": "/search/PAR0101ABJ1?t=KQ17988012001798888800001520CDGNBOABJ_e0391e1abbe223dd853d2ef5ae38b494_27981&search_date=05122026&expected_price_uuid=01a247a5-76df-8040-62e1-c18fdce482b9&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=6Q7CsKfsHqXv9fU8XEMp1w&expected_price_source=share&expected_price_currency=eur&expected_price=310",
-   "seenAt": "2026-12-05T23:02:11.884Z"
+   "seenAt": "2026-12-06T03:49:56.996Z"
   },
   "lastAlert": null
  },
@@ -553,7 +553,7 @@
    "departure_at": "2027-02-27T23:00:00+01:00",
    "transfers": 1,
    "link": "/search/PAR2702ALG1?t=FR18037692001803799800000510BVABCNALG_e0c05eeaba0305f9d0af19ebc0bff97f_4949&search_date=01122026&expected_price_uuid=01a23311-257b-8031-26b1-96c12235da27&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CvQazaRBvDheE6dbeTMa_Q&expected_price_source=share&expected_price_currency=eur&expected_price=55",
-   "seenAt": "2026-12-05T23:02:13.213Z"
+   "seenAt": "2026-12-06T03:49:58.489Z"
   },
   "lastAlert": null
  },
@@ -743,7 +743,7 @@
    "departure_at": "2027-01-02T06:30:00+01:00",
    "transfers": 0,
    "link": "/search/PAR0201TUN1?t=TO17988714001798880100000145ORYTUN_809989789a5c7fc9d3a1e1f99a18f929_7163&search_date=04122026&expected_price_uuid=01a23ef3-4d3f-8040-22e2-97018de9c67b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1611BNwrOGZlpMQRQPcMpA&expected_price_source=share&expected_price_currency=eur&expected_price=80",
-   "seenAt": "2026-12-05T23:02:16.109Z"
+   "seenAt": "2026-12-06T03:50:01.729Z"
   },
   "lastAlert": null
  },
@@ -928,7 +928,7 @@
    "departure_at": "2027-02-14T10:10:00+01:00",
    "transfers": 2,
    "link": "/search/PAR1402BKO1?t=AT18025998001802652900000945BVATSFVCECMNBKO_26b4acf4baddd027c9ab97036cdf669d_27981&search_date=05122026&expected_price_uuid=01a24750-8284-8031-2442-47bf330eb3e5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RnjFTc8u08Hud7FazeDgdg&expected_price_source=share&expected_price_currency=eur&expected_price=310",
-   "seenAt": "2026-12-05T23:02:17.488Z"
+   "seenAt": "2026-12-06T03:50:03.372Z"
   },
   "lastAlert": null
  },
@@ -1113,7 +1113,7 @@
    "departure_at": "2027-01-26T16:30:00+01:00",
    "transfers": 1,
    "link": "/search/PAR2601DLA1?t=AT18009810001801019100000635ORYCMNDLA_2fbe02469cdc6dc3d21e578e5722e335_33206&search_date=05122026&expected_price_uuid=01a24718-d65d-8030-a8fb-54aa9adf98ee&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=vPZ-oNnECDHhFvc09pdA6A&expected_price_source=share&expected_price_currency=eur&expected_price=368",
-   "seenAt": "2026-12-05T23:02:19.355Z"
+   "seenAt": "2026-12-06T03:50:04.868Z"
   },
   "lastAlert": null
  },
@@ -1298,7 +1298,7 @@
    "departure_at": "2027-02-17T17:35:00+01:00",
    "transfers": 1,
    "link": "/search/BRU1702FIH1?t=AT18028857001802930100000740BRUCMNFIH_9a00b6bc4fe4b7c02e712529901ea0b1_34750&search_date=05122026&expected_price_uuid=01a246c8-da4a-8040-adeb-621e7236a24e&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=OQr4FxWckQ9No5Q8jsZTAQ&expected_price_source=share&expected_price_currency=eur&expected_price=385",
-   "seenAt": "2026-12-05T23:02:20.835Z"
+   "seenAt": "2026-12-06T03:50:06.476Z"
   },
   "lastAlert": null
  },
@@ -1483,7 +1483,7 @@
    "departure_at": "2027-01-06T06:25:00+01:00",
    "transfers": 0,
    "link": "/search/LYS0601ALG1?t=TO17992167001799223900000120LYSALG_d024569737c323fcb753ad086a48fe40_4243&search_date=05122026&expected_price_uuid=01a2467c-6172-8031-60bb-65e11abceada&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vY7-87Hy1W1eeqI6JncDGg&expected_price_source=share&expected_price_currency=eur&expected_price=47",
-   "seenAt": "2026-12-05T23:02:22.324Z"
+   "seenAt": "2026-12-06T03:50:07.936Z"
   },
   "lastAlert": null
  },
@@ -1668,7 +1668,7 @@
    "departure_at": "2027-01-15T21:45:00-05:00",
    "transfers": 2,
    "link": "/search/YMQ1501ALG1?t=TP18000495001800171000001665YULLISBCNALG_c7405c43bb7b24dac8b78f7693e629fe_27986&search_date=01122026&expected_price_uuid=01a23330-c023-8030-6745-df66df9e74bf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XYIVhxpgY9TuBR4ZavwxKQ&expected_price_source=share&expected_price_currency=eur&expected_price=311",
-   "seenAt": "2026-12-05T23:02:23.796Z"
+   "seenAt": "2026-12-06T03:50:09.625Z"
   },
   "lastAlert": null
  },
@@ -1853,7 +1853,7 @@
    "departure_at": "2027-01-13T17:15:00+01:00",
    "transfers": 0,
    "link": "/search/PAR1301CMN1?t=TO17998605001799868600000195ORYCMN_f5844b9b29a7ebc99cf4ede11da46859_6774&search_date=04122026&expected_price_uuid=01a24180-1704-8040-a984-6b7f931897e6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gBC4lsiBOdQgBXT_Am3Dag&expected_price_source=share&expected_price_currency=eur&expected_price=75",
-   "seenAt": "2026-12-05T23:02:14.678Z"
+   "seenAt": "2026-12-06T03:50:00.077Z"
   },
   "lastAlert": null
  },
@@ -2030,7 +2030,7 @@
    "departure_at": "2027-01-18T14:45:00+01:00",
    "transfers": 1,
    "link": "/search/PAR1801ORN1?t=FR18002835001800343500001000BVAALCORN_f17de74194edff04c54449a46ec921d2_5794&search_date=05122026&expected_price_uuid=01a245db-cb91-8030-27e8-57081b7d2b10&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YsvwyCfnfTzICEGK8yzSUg&expected_price_source=share&expected_price_currency=eur&expected_price=64",
-   "seenAt": "2026-12-05T23:02:25.206Z"
+   "seenAt": "2026-12-06T03:50:11.182Z"
   },
   "lastAlert": null
  },
@@ -2207,7 +2207,7 @@
    "departure_at": "2027-02-02T07:20:00+01:00",
    "transfers": 0,
    "link": "/search/PAR0202CZL1?t=TO18015528001801561800000150ORYCZL_ab73d3ad18bba6c05bb3dd82e26225eb_8434&search_date=04122026&expected_price_uuid=01a2412e-bf7c-8040-201b-fb6eadb6e23c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=L_XakZ0W_N32Gtq83iBlQw&expected_price_source=share&expected_price_currency=eur&expected_price=94",
-   "seenAt": "2026-12-05T23:02:26.593Z"
+   "seenAt": "2026-12-06T03:50:12.675Z"
   },
   "lastAlert": null
  },
@@ -2384,7 +2384,7 @@
    "departure_at": "2026-12-09T19:40:00+01:00",
    "transfers": 0,
    "link": "/search/MRS0912ALG1?t=V717968452001796851200000100MRSALG_3b34b51dc708f2b6dbda2e4d5197e7f9_4319&search_date=02122026&expected_price_uuid=01a2389e-9e63-8031-242c-130e63c15dcf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eiCPvYi4OZUKLmV-fexQqg&expected_price_source=share&expected_price_currency=eur&expected_price=48",
-   "seenAt": "2026-12-05T23:02:28.107Z"
+   "seenAt": "2026-12-06T03:50:14.270Z"
   },
   "lastAlert": null
  },
@@ -2561,7 +2561,7 @@
    "departure_at": "2027-01-11T11:00:00+01:00",
    "transfers": 0,
    "link": "/search/PAR1101RAK1?t=FR17996652001799673600000200BVARAK_fb5636d184207ecd1c842061a353613f_2058&search_date=30112026&expected_price_uuid=01a22e20-4776-8031-65a7-52b7926d88a7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Hr1ViNvDIkl0ofqmr32MvA&expected_price_source=share&expected_price_currency=eur&expected_price=23",
-   "seenAt": "2026-12-05T23:02:29.573Z"
+   "seenAt": "2026-12-06T03:50:15.774Z"
   },
   "lastAlert": null
  },
@@ -2738,7 +2738,7 @@
    "departure_at": "2027-01-02T11:10:00+01:00",
    "transfers": 0,
    "link": "/search/PAR0201AGA1?t=FR17988882001798897200000210BVAAGA_d60e7f0fbb5c0472feb77e454784dd3d_3070&search_date=05122026&expected_price_uuid=01a2450c-2dd0-8040-2e23-f5684df8cd95&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2xZjgrFs6xbkI9cJzNC11g&expected_price_source=share&expected_price_currency=eur&expected_price=34",
-   "seenAt": "2026-12-05T23:02:30.979Z"
+   "seenAt": "2026-12-06T03:50:17.369Z"
   },
   "lastAlert": null
  },
@@ -2906,16 +2906,16 @@
    },
    {
     "date": "2026-12-06",
-    "price": 143
+    "price": 117
    }
   ],
   "best": {
-   "price": 143,
-   "airline": "FR",
-   "departure_at": "2026-12-28T21:00:00+01:00",
+   "price": 117,
+   "airline": "TP",
+   "departure_at": "2026-12-07T06:00:00+01:00",
    "transfers": 1,
-   "link": "/search/BRU2812CMN1?t=FR17984916001798530000000700CRLTNGCMN_7074bd088ec0f87b56b9d664619ae035_12883&search_date=01122026&expected_price_uuid=01a23286-4678-8040-6850-d927bd70a105&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q5ACW3kOeXR33xTosqbosw&expected_price_source=share&expected_price_currency=eur&expected_price=143",
-   "seenAt": "2026-12-05T23:02:32.426Z"
+   "link": "/search/BRU0712CMN1?t=TP17966232001796639400000330BRULISCMN_658101abfb4c1eec623c4afc501ebd6a_10587&search_date=06122026&expected_price_uuid=01a248f3-1ab0-8031-2a9a-4643a76b15f3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MCWnuiaZleoisHI3VR_qkw&expected_price_source=share&expected_price_currency=eur&expected_price=117",
+   "seenAt": "2026-12-06T03:50:18.959Z"
   },
   "lastAlert": null
  },
@@ -3092,7 +3092,7 @@
    "departure_at": "2026-12-30T16:10:00+01:00",
    "transfers": 0,
    "link": "/search/PAR3012DJE1?t=TO17986470001798657500000175ORYDJE_55106e68388aa1bfc1781cdb5bc6ff27_7774&search_date=01122026&expected_price_uuid=01a231aa-0a66-8040-a886-b94611289a97&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=I9HFEeYobNfSvQ-gxwOjcw&expected_price_source=share&expected_price_currency=eur&expected_price=86",
-   "seenAt": "2026-12-05T23:02:33.907Z"
+   "seenAt": "2026-12-06T03:50:20.552Z"
   },
   "lastAlert": null
  },
@@ -3249,7 +3249,7 @@
    "departure_at": "2027-01-14T18:15:00+01:00",
    "transfers": 3,
    "link": "/search/PAR1401LFW1?t=AT17999505001800064800001965BVASVQNTECMNLFW_9b50fed9135e718930655b63c0d91f4f_35046&search_date=01122026&expected_price_uuid=01a2323d-752c-8040-2233-2cedd5be21e8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n2ITDOnm8m7Ae-9CLgGv2Q&expected_price_source=share&expected_price_currency=eur&expected_price=390",
-   "seenAt": "2026-12-05T23:02:35.522Z"
+   "seenAt": "2026-12-06T03:50:22.156Z"
   },
   "lastAlert": {
    "price": 390,
@@ -3429,7 +3429,7 @@
    "departure_at": "2027-02-10T06:45:00+01:00",
    "transfers": 1,
    "link": "/search/PAR1002COO1?t=TK18022419001802298600000945CDGISTCOO_649002305183e129ed01f1d6a1175d97_40214&search_date=03122026&expected_price_uuid=01a23b95-4a72-8031-6e14-e2f624057997&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=RY89UZbQSnMJPtmkjyKmHA&expected_price_source=share&expected_price_currency=eur&expected_price=449",
-   "seenAt": "2026-12-05T23:02:36.875Z"
+   "seenAt": "2026-12-06T03:50:23.661Z"
   },
   "lastAlert": null
  },
@@ -3606,7 +3606,7 @@
    "departure_at": "2026-12-13T14:30:00+01:00",
    "transfers": 1,
    "link": "/search/PAR1312CKY1?t=AH17971722001797205800000620CDGALGCKY_cc47c6cd204cb6f569a1ad6c755c9a45_31030&search_date=29112026&expected_price_uuid=01a225ff-67d4-8040-a404-04a1137c9145&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vmVR1zjY7wvB7tMKBEePNg&expected_price_source=share&expected_price_currency=eur&expected_price=347",
-   "seenAt": "2026-12-05T23:02:38.252Z"
+   "seenAt": "2026-12-06T03:50:25.233Z"
   },
   "lastAlert": null
  },
@@ -3783,7 +3783,7 @@
    "departure_at": "2027-02-20T11:15:00+01:00",
    "transfers": 1,
    "link": "/search/PAR2002NSI1?t=TK18031221001803174000000865CDGISTNSI_aaa7abd3fab3e61410ab08d863fbcc22_38627&search_date=01122026&expected_price_uuid=01a22f15-b9d6-8040-2bed-ee76e0460646&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=L1RnXGL_t9JOecz8U-n9Nw&destination_airports=0&expected_price_source=share&expected_price_currency=eur&expected_price=432",
-   "seenAt": "2026-12-05T23:02:39.625Z"
+   "seenAt": "2026-12-06T03:50:26.916Z"
   },
   "lastAlert": null
  },
@@ -3960,7 +3960,7 @@
    "departure_at": "2027-01-27T13:30:00Z",
    "transfers": 1,
    "link": "/search/DKR2701PAR1?t=TO18010566001801126800001110DSSNCEORY_6a9b328e68231cb0ae61c0ccff7506db_16178&search_date=03122026&expected_price_uuid=01a239d9-4b38-8040-6892-1576031a2990&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=L0q2J0beto8c5U9HuIJd0Q&expected_price_source=share&expected_price_currency=eur&expected_price=180",
-   "seenAt": "2026-12-05T23:02:41.025Z"
+   "seenAt": "2026-12-06T03:50:28.630Z"
   },
   "lastAlert": null
  },
@@ -4137,7 +4137,7 @@
    "departure_at": "2026-12-12T14:00:00Z",
    "transfers": 1,
    "link": "/search/ABJ1212PAR1?t=HC17970840001797144300000945ABJDSSCDG_b74c9ec1991e25ff8c66f8ce478680de_29240&search_date=02122026&expected_price_uuid=01a23653-67a8-8030-abd5-1f04a77d6bb7&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=Ot73j4cwrDRVctpNg1aV0g&expected_price_source=share&expected_price_currency=eur&expected_price=325",
-   "seenAt": "2026-12-05T23:02:42.383Z"
+   "seenAt": "2026-12-06T03:50:30.390Z"
   },
   "lastAlert": null
  },
@@ -4309,12 +4309,12 @@
    }
   ],
   "best": {
-   "price": 40,
+   "price": 41,
    "airline": "TO",
-   "departure_at": "2026-12-21T14:35:00+01:00",
+   "departure_at": "2026-12-18T20:15:00+01:00",
    "transfers": 0,
-   "link": "/search/ALG2112PAR1?t=TO17978637001797872700000150ALGORY_13a6cc104725b95409ef9169582d1c31_3611&search_date=05122026&expected_price_uuid=01a2470c-f4bd-8040-614b-ccfe76d7bff4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5e9PNszlnSVA0xO7DZjOzg&expected_price_source=share&expected_price_currency=eur&expected_price=40",
-   "seenAt": "2026-12-05T23:02:43.749Z"
+   "link": "/search/ALG1812PAR1?t=TO17976249001797633900000150ALGORY_1c3c4a12b6d876deb20411fdaee082da_3668&search_date=05122026&expected_price_uuid=01a244df-9c6d-8040-a068-2871f5b0ae11&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nJAd0lj-H0utPqINxHQLHA&expected_price_source=share&expected_price_currency=eur&expected_price=41",
+   "seenAt": "2026-12-06T03:50:31.809Z"
   },
   "lastAlert": null
  },
@@ -4491,7 +4491,7 @@
    "departure_at": "2026-12-18T05:50:00+01:00",
    "transfers": 0,
    "link": "/search/CMN1812PAR1?t=TO17975730001797587700000185CMNORY_25818ce5de9464356cab991c591b4baa_5133&search_date=02122026&expected_price_uuid=01a2375a-fefe-8031-2432-324f89edfaea&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eoxdM1JgXRPoJ-_XjlQ2eQ&expected_price_source=share&expected_price_currency=eur&expected_price=57",
-   "seenAt": "2026-12-05T23:02:45.085Z"
+   "seenAt": "2026-12-06T03:50:33.404Z"
   },
   "lastAlert": null
  },
@@ -4668,7 +4668,7 @@
    "departure_at": "2026-12-18T19:30:00+01:00",
    "transfers": 0,
    "link": "/search/TUN1812PAR1?t=TO17976222001797631800000160TUNORY_4293372f38053f77822aaf83c77adb04_3283&search_date=29112026&expected_price_uuid=01a22987-8e84-8030-2943-6cee3dff9532&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nJz4HJQswOYpAijQLnwrKQ&expected_price_source=share&expected_price_currency=eur&expected_price=36",
-   "seenAt": "2026-12-05T23:02:46.433Z"
+   "seenAt": "2026-12-06T03:50:35.113Z"
   },
   "lastAlert": null
  },
@@ -4845,7 +4845,7 @@
    "departure_at": "2027-01-18T19:55:00Z",
    "transfers": 1,
    "link": "/search/BKO1801PAR1?t=AT18003021001800371700001100BKOCMNORY_9681699d9e066c7dfed69a150a092f83_26054&search_date=03122026&expected_price_uuid=01a23c66-7e76-8031-6bdf-764e11145b39&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=GNx7sSVs1qtqdogdKUqCQw&expected_price_source=share&expected_price_currency=eur&expected_price=291",
-   "seenAt": "2026-12-05T23:02:47.779Z"
+   "seenAt": "2026-12-06T03:50:36.824Z"
   },
   "lastAlert": null
  },
@@ -5022,7 +5022,7 @@
    "departure_at": "2026-12-18T05:25:00+01:00",
    "transfers": 1,
    "link": "/search/DLA1812PAR1?t=AT17975715001797611100000660DLACMNCDG_ce6a3ed66028a4390acf052cfcc05477_35754&search_date=29112026&expected_price_uuid=01a2283b-f922-8040-6af3-7c7db8990674&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rv1BxpzCXZ1D-bb09wYTeA&expected_price_source=share&expected_price_currency=eur&expected_price=397",
-   "seenAt": "2026-12-05T23:02:49.148Z"
+   "seenAt": "2026-12-06T03:50:38.337Z"
   },
   "lastAlert": null
  },
@@ -5199,7 +5199,7 @@
    "departure_at": "2026-12-06T13:25:00+01:00",
    "transfers": 1,
    "link": "/search/FIH0612BRU1?t=ET17965635001796624400001015FIHADDBRU_8c7de0f9629e52d1a82e2104fcbacaa8_47071&search_date=30112026&expected_price_uuid=01a22c3a-eb45-8040-ac51-c05a5498815d&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=bOGOUsBe43jq-bkJnwRiZg&expected_price_source=share&expected_price_currency=eur&expected_price=525",
-   "seenAt": "2026-12-05T23:02:50.518Z"
+   "seenAt": "2026-12-06T03:50:40.020Z"
   },
   "lastAlert": null
  },
@@ -5376,7 +5376,7 @@
    "departure_at": "2026-12-14T21:55:00+01:00",
    "transfers": 0,
    "link": "/search/ALG1412LYS1?t=TO17972853001797292500000120ALGLYS_85911f6619925f8a330cff10cc010105_3986&search_date=04122026&expected_price_uuid=01a2419b-b072-8031-6224-1e1e3aee657b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=zXmIB_idktjIbKhhD_2dqw&expected_price_source=share&expected_price_currency=eur&expected_price=44",
-   "seenAt": "2026-12-05T23:02:52.056Z"
+   "seenAt": "2026-12-06T03:50:41.504Z"
   },
   "lastAlert": {
    "price": 39,
@@ -5556,7 +5556,7 @@
    "departure_at": "2026-12-17T14:35:00+01:00",
    "transfers": 0,
    "link": "/search/ALG1712MRS1?t=TO17975181001797524100000100ALGMRS_a711a0a6523b21a4885b432252805e16_2627&search_date=02122026&expected_price_uuid=01a237a4-12eb-8031-2c4d-a9ddb4d35520&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=_7wYD_9JaViyi3p8e-d4mQ&expected_price_source=share&expected_price_currency=eur&expected_price=29",
-   "seenAt": "2026-12-05T23:02:53.521Z"
+   "seenAt": "2026-12-06T03:50:43.136Z"
   },
   "lastAlert": null
  }
